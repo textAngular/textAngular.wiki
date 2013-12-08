@@ -23,6 +23,17 @@ OR
 ```
 This acts similar to a regular AngularJS / form input if you give it a name attribute, allowing for form submission and AngularJS form validation.
 
+Lastly you will need a variant of the following CSS to ensure that the editor takes up a sensible amount of space on the page:
+```css
+.ta-editor {
+  min-height: 300px;
+  height: auto;
+  overflow: auto;
+  font-family: inherit;
+  font-size: 100%;
+}
+```
+
 Have fun!
  
 **Important Note:** Though textAngular supports the use of all attributes in it's input, please note that angulars ng-bind-html **WILL** strip out all of your style attributes.
