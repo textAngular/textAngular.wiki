@@ -1,15 +1,15 @@
-When the textAngular directive is compiled, it replaces the element it was invoked on as follows:
+There are several classes that allow you to customise the css used to style the WYSIWYG and HTML editors. You can set these via the `ta-text-editor-class` and `ta-html-editor-class` attributes as shown below with their default values.
 ```html
-<text-angular name="htmlcontent" ng-model="htmlcontent" ta-text-editor-class="textEditorClass" ta-html-editor-class="htmlEditorClass"></text-angular>
+<text-angular name="htmlcontent" ng-model="htmlcontent" ta-text-editor-class="form-content" ta-html-editor-class="form-content"></text-angular>
 ```
 Is replaced with:
 ```html
 <div text-angular="text-angular" name="htmlcontent" ng-model="htmlcontent" class="ta-root">
   <div class="ta-toolbar btn-toolbar">...</div>
-  <div contenteditable="true" class="ta-text ta-editor htmlEditorClass">
+  <div contenteditable="true" class="ta-text ta-editor form-content">
     ...(This is a WYSIWYG view)
   </div>
-  <pre contenteditable="true" class="ta-html ta-editor textEditorClass">
+  <pre contenteditable="true" class="ta-html ta-editor form-content">
     ...(This is the view that shows the HTML tags)
   </pre>
   <input type="hidden" style="display: none;" name="htmlcontent" value="...">
