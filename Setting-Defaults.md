@@ -10,15 +10,20 @@ This object contains all of the display and class default options. These values 
 
 ```js
 $rootScope.textAngularOpts = {
-	toolbar: [['h1', 'h2', 'h3', 'p', 'pre', 'bold', 'italics', 'ul', 'ol', 'redo', 'undo', 'clear'], ['html', 'insertImage', 'insertLink']],
-	classes: {
-		toolbar: "btn-toolbar",
-		toolbarGroup: "btn-group",
-		toolbarButton: "btn btn-default",
-		toolbarButtonActive: "active",
-		textEditor: 'form-control',
-		htmlEditor: 'form-control'
-	}
+  toolbar: [
+    ['h1', 'h2', 'h3', 'p', 'pre', 'quote'],
+    ['bold', 'italics', 'underline', 'ul', 'ol', 'redo', 'undo', 'clear'],
+    ['justifyLeft','justifyCenter','justifyRight'],
+    ['html', 'insertImage', 'insertLink', 'unlink']
+  ],
+  classes: {
+    toolbar: "btn-toolbar",
+    toolbarGroup: "btn-group",
+    toolbarButton: "btn btn-default",
+    toolbarButtonActive: "active",
+    textEditor: 'form-control',
+    htmlEditor: 'form-control'
+  }
 }
 ```
 
