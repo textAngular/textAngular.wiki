@@ -7,7 +7,9 @@ The toolbar is an implementation of Bootstraps [Button Toolbar](http://getbootst
 ```html
 <div text-angular ng-model="htmlVariable" ta-toolbar-class="btn-toolbar" ta-toolbar-group-class="btn-group" ta-toolbar-button-class="btn btn-default" ta-toolbar-button-active-class="active"></text-angular>
 ```
+
 Converts to:
+
 ```html
 <div text-angular ...>
   <div class="ta-toolbar btn-toolbar">
@@ -22,7 +24,8 @@ Converts to:
 
 ## Defining the toolbar
 
-The toolbar is comprised of several groups of buttons, these are defined by another HTML tag. This tag, unlike the previous ones, is a compiled tag so you can use a javascript variable or the input as in the example: ```html
+The toolbar is comprised of several groups of buttons, these are defined by another HTML tag. This tag, unlike the previous ones, is a compiled tag so you can use a javascript variable or the input as in the example: 
+```html
 <text-angular ta-toolbar="[['h1','h2','h3'],['bold','italics']]"></text-angular>
 ```
 This would output the following toolbar (simplified from full version):
