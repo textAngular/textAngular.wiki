@@ -19,4 +19,4 @@ Is replaced with:
 
 The important options here are the two attributes on the original tag: ta-text-editor-class and ta-html-editor-class. These are two of several pass-through class attributes that allow you to change the classes applied on an editor by editor basis.
 
-To change these classes across all textAngular instances see Setting Defaults
+To change these classes across all textAngular instances see [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
