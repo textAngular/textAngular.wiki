@@ -5,4 +5,4 @@ Welcome to the textAngular wiki!
 * [Getting Started](https://github.com/fraywing/textAngular/wiki/Getting-Started)
 * [Styling the Editor](https://github.com/fraywing/textAngular/wiki/Styling-the-Editor)
 * [Customising the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
-* Setting Defaults
+* [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
