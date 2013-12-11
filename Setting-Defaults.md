@@ -17,6 +17,7 @@ $rootScope.textAngularOpts = {
     ['html', 'insertImage', 'insertLink', 'unlink']
   ],
   classes: {
+    focussed: "focussed",
     toolbar: "btn-toolbar",
     toolbarGroup: "btn-group",
     toolbarButton: "btn btn-default",
