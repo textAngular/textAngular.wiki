@@ -11,10 +11,8 @@ This object contains all of the display and class default options. These values 
 ```js
 $rootScope.textAngularOpts = {
   toolbar: [
-    ['h1', 'h2', 'h3', 'p', 'pre', 'quote'],
-    ['bold', 'italics', 'underline', 'ul', 'ol', 'redo', 'undo', 'clear'],
-    ['justifyLeft','justifyCenter','justifyRight'],
-    ['html', 'insertImage', 'insertLink', 'unlink']
+        ['h1', 'h2', 'h3', 'p', 'pre', 'bold', 'italics', 'ul', 'ol', 'redo', 'undo', 'clear'], 
+        ['html', 'insertImage', 'insertLink']
   ],
   classes: {
     focussed: "focussed",
@@ -27,6 +25,10 @@ $rootScope.textAngularOpts = {
   }
 }
 ```
+
+### Supported Options
+
+`bold` `clear` `h1` `h2` `h3` `html` `insertImage` `insertLink` `italics` `justifyCenter` `justifyLeft` `justifyRight` `ol` `p` `pre` `quote` `redo` `ul` `undo`
 
 ## 2. textAngularTools
 
