@@ -1,0 +1,11 @@
+Welcome to the textAngular wiki!
+
+This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](https://github.com/fraywing/textAngular/wiki/textAngular-Docs-v1.1.x)
+
+## Pages:
+
+* [Getting Started](https://github.com/fraywing/textAngular/wiki/Getting-Started)
+* [Displaying HTML](https://github.com/fraywing/textAngular/wiki/Displaying-HTML)
+* [Styling the Editor](https://github.com/fraywing/textAngular/wiki/Styling-the-Editor)
+* [Customising the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
+* [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
