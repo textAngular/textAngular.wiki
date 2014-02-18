@@ -6,14 +6,13 @@ Demo is available at: http://www.textangular.com
 ## Requirements
 
 1. `AngularJS` ≥ `1.2.x` ;
-2. `Angular Sanitize` ≥ `1.2.x`.
+2. `textAngular-Sanitize` This is a fork of Angular Sanitize v1.2.x. The standard Angular Sanitize strips out some attributes that it shouldn't in the case of textAngular.
 
 ### Optional requirements
 
 1. [Bootstrap 3.x](http://getbootstrap.com/) for the default styles
 2. [Font-Awesome 4.x](http://fortawesome.github.io/Font-Awesome/) for the default icons on the toolbar
 3. [Rangy 1.x](https://code.google.com/p/rangy/) for better activeState detection and more dynamic plugins, also the selectionsaverestore module.
-4. `textAngular Sanitize` This replaces the Angular Sanitize file as it is a little more permissive in what you can and can't use in style tags. This is available in the repository or download binaries.
 
 ### Usage
 
