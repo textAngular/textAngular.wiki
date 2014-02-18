@@ -13,7 +13,7 @@ Demo is available at: http://www.textangular.com
 1. [Bootstrap 3.x](http://getbootstrap.com/) for the default styles
 2. [Font-Awesome 4.x](http://fortawesome.github.io/Font-Awesome/) for the default icons on the toolbar
 3. [Rangy 1.x](https://code.google.com/p/rangy/) for better activeState detection and more dynamic plugins, also the selectionsaverestore module.
-4. `textAngular Sanitize` This replaces the Angular Sanitize file as it is a little more permissive in what you can and can't use in style tags.
+4. `textAngular Sanitize` This replaces the Angular Sanitize file as it is a little more permissive in what you can and can't use in style tags. This is available in the repository or download binaries.
 
 ### Usage
 
