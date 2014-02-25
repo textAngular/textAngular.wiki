@@ -44,3 +44,20 @@ There are 3 attributes that are used for displaying data that are as follows:
 * **name** This is used for getting the editor scope via the textAngularManager or if you are using native form submissions.
 * **placeholder** This is a static attribute, any HTML that is put in this tag will be displayed when the editor is blank.
 * **ta-disabled** This functions like a read-only attribute, if it evaluates to true, you can't change the editor via any method.
+
+## Editor Setup Options
+
+There are two setup functions that can be assigned globally via ta-options in the setup decorator (`taOptions.setup.textEditorSetup` and `taOptions.setup.htmlEditorSetup`) or by passing a function name through to the attribute. The attributes are `ta-text-editor-setup` and `ta-html-editor-setup`. These functions are called and passed in their respective element **before** they are compiled allowing you to add in any display directives you want. In the following example we will use [ui-codemirror](https://github.com/angular-ui/ui-codemirror) angular module on the text-area to format our html output.
+
+Controller Code:
+```js
+$scope.textAreaSetup = function($element){
+  $element.attr('ui-codemirror', '');
+};
+```
+Display Code:
+```html
+<text-angular name='test' taTextEditorSetup='textAreaSetup'></text-angular>
+```
+
+Using this the RAW Html editor will now look similar to the editor on this page: [http://codemirror.net/](http://codemirror.net/)
