@@ -57,7 +57,7 @@ $scope.textAreaSetup = function($element){
 ```
 Display Code:
 ```html
-<text-angular name='test' taTextEditorSetup='textAreaSetup'></text-angular>
+<text-angular name='test' ta-text-editor-setup='textAreaSetup'></text-angular>
 ```
 
 Using this the RAW Html editor will now look similar to the editor on this page: [http://codemirror.net/](http://codemirror.net/)
