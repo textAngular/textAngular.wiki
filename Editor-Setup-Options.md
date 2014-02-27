@@ -1,3 +1,5 @@
+**IMPORTANT** When working with the editor settings a reference to `ta-text-...` refers to the WYSIWYG editor, `ta-html-...` refers to the RAW HTML code view editor.
+
 There are several optional settings for initialising the editor as follows:
 
 ## Data Attributes
