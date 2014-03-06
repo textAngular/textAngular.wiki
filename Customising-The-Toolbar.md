@@ -63,7 +63,7 @@ module.config(function($provide){
 		taRegisterTool('colourRed', {
 			iconclass: "fa fa-square red",
 			action: function(){
-				this.$parent.wrapSelection('formatBlock', '<span style="color: red">');
+				this.$editor().wrapSelection('insertHTML', '<SPAN style="color: red">');
 			}
 		});
 		// add the button to the default toolbar definition
