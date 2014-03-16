@@ -63,7 +63,7 @@ module.config(function($provide){
 		taRegisterTool('colourRed', {
 			iconclass: "fa fa-square red",
 			action: function(){
-				this.$editor().wrapSelection('insertHTML', '<SPAN style="color: red">');
+				this.$editor().wrapSelection('forecolor', 'red');
 			}
 		});
 		// add the button to the default toolbar definition
@@ -72,7 +72,7 @@ module.config(function($provide){
 	}]);
 });
 ```
-
+**Note:** For a full list of commands used in wrapSelection (passes through to execCommand) and their support across browsers refer to [http://quirksmode.org/dom/execCommand.html](http://quirksmode.org/dom/execCommand.html)
 As follows is an explanation of the individual keys of the tool plugin object:
 (Note that `this` will always refer to the scope of the tool)
 
