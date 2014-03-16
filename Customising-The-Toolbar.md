@@ -67,7 +67,7 @@ module.config(function($provide){
 			}
 		});
 		// add the button to the default toolbar definition
-		taOptions.toolbar[1].push('colorRed');
+		taOptions.toolbar[1].push('colourRed');
 		return taOptions;
 	}]);
 });
