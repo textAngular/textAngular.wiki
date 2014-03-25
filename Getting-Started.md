@@ -18,7 +18,7 @@ Demo is available at: http://www.textangular.com
 
 1. Get textAngular via `bower install textAngular`, using the cdn at http://cdnjs.cloudflare.com/ajax/libs/textAngular/1.1.2/textAngular.min.js or from the github page https://github.com/fraywing/textAngular/releases/latest
 2. Include textAngular.js or textAngular.min.js in your project using script tags
-3. Include textAngular-sanitize.js, textAngular-sanitize.min.js or angular-sanitize.min.js in your project using script tags
+3. Include textAngular-sanitize.js or angular-sanitize.min.js in your project using script tags
 4. Include the following in your CSS as a starting point, this helps with displaying the editor in a sensible fashion:  
 
     ```css
