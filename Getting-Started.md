@@ -18,9 +18,22 @@ Demo is available at: http://www.textangular.com
 
 1. Get textAngular via `bower install textAngular`, using the cdn at http://cdnjs.cloudflare.com/ajax/libs/textAngular/1.1.2/textAngular.min.js or from the github page https://github.com/fraywing/textAngular/releases/latest
 2. Include textAngular.js or textAngular.min.js in your project using script tags
-2. Include textAngular-sanitize.js, textAngular-sanitize.min.js or angular-sanitize.min.js in your project using script tags
-3. Add a dependency to `textAngular` in your app module, for example: ```angular.module('myModule', ['textAngular'])```.
-4. Create an element to hold the editor and add an `ng-model="htmlVariable"` attribute where `htmtlVariable` is the scope variable that will hold the HTML entered into the editor:
+3. Include textAngular-sanitize.js, textAngular-sanitize.min.js or angular-sanitize.min.js in your project using script tags
+4. Include the following in your CSS as a starting point, this helps with displaying the editor in a sensible fashion:  
+
+    ```css
+    .ta-editor {
+        min-height: 300px;
+        height: auto;
+        overflow: auto;
+        font-family: inherit;
+        font-size: 100%;
+        margin:20px 0;
+    }
+    ```
+
+5. Add a dependency to `textAngular` in your app module, for example: ```angular.module('myModule', ['textAngular'])```.
+6. Create an element to hold the editor and add an `ng-model="htmlVariable"` attribute where `htmtlVariable` is the scope variable that will hold the HTML entered into the editor:
 ```html
 <div text-angular ng-model="htmlVariable"></div>
 ```
