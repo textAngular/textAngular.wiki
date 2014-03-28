@@ -79,8 +79,8 @@ As follows is an explanation of the individual keys of the tool plugin object:
 First the parameters that may be passed in:
 * **`action:`** _[function(deferred, restoreSelection)]_ a function that is executed on clicking on the button - this will allways be executed using ng-click and will overwrite any ng-click value in the display attribute. The function is passed a deferred object ($q.defer()), if this is wanted to be used `return false;` from the action and manually call `deferred.resolve();` elsewhere to notify the editor that the action has finished. restoreSelection is only defined if the rangy library is included and it can be called as `restoreSelection()` to restore the users selection in the WYSIWYG editor.
 * **`display:`** _[string]?_ Optional, an HTML element to be displayed as the buton. The `scope` of the button is the tool definition object with some additional functions. If set this will cause buttontext and iconclass to be ignored.
-* **`buttontext:`** _[string]?_ if this is defined it will replace the contents of the element contained in the `display` element
-* **`iconclass:`** _[string]?_ if this is defined an icon (<i>) will be appended to the `display` element with this string as it's class
+* **`buttontext:`** _[string]?_ if this is defined it will replace the contents of the button element.
+* **`iconclass:`** _[string]?_ if this is defined an icon (`<i>`) will be appended to the button element with this string as it's class
 * **`activestate:`** _[function(commonElement)]?_ this function is called on every caret movement, if it returns true then the class taOptions.classes.toolbarButtonActive will be applied to the `display` element, else the class will be removed. If the rangy library is loaded commonElement will be an angular.element object that contains ALL of the selection.
 * **`disabled:`** _[function()]?_ if this function returns true then the tool will have the class taOptions.classes.disabled applied to it, else it will be removed.
 
