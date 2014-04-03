@@ -2,28 +2,28 @@ To set global defaults that affect all of your text-angular instances we recomme
 See below for an example:
 
 ```js
-angular.module("textAngularTest", ['textAngular'])
+angular.module('textAngularTest', ['textAngular'])
 	.config(function($provide){
 		// this demonstrates how to register a new tool and add it to the default toolbar
 		$provide.decorator('taOptions', ['$delegate', function(taOptions){
 			// $delegate is the taOptions we are decorating
-			// here we change taOptions to be the default of taOptions for example
-			taOptions = {toolbar: [
+			// here we override the default toolbars and classes specified in taOptions.
+			taOptions.toolbar = [
 				['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'pre', 'quote'],
 				['bold', 'italics', 'underline', 'ul', 'ol', 'redo', 'undo', 'clear'],
 				['justifyLeft','justifyCenter','justifyRight'],
 				['html', 'insertImage', 'insertLink', 'unlink']
-			],
-			classes: {
-				focussed: "focussed",
-				toolbar: "btn-toolbar",
-				toolbarGroup: "btn-group",
-				toolbarButton: "btn btn-default",
-				toolbarButtonActive: "active",
-				disabled: "disabled",
+			];
+			taOptions.classes = {
+				focussed: 'focussed',
+				toolbar: 'btn-toolbar',
+				toolbarGroup: 'btn-group',
+				toolbarButton: 'btn btn-default',
+				toolbarButtonActive: 'active',
+				disabled: 'disabled',
 				textEditor: 'form-control',
 				htmlEditor: 'form-control'
-			}};
+			};
 			return taOptions; // whatever you return will be the taOptions
 		}]);
 		// this demonstrates changing the classes of the icons for the tools for font-awesome v3.x
