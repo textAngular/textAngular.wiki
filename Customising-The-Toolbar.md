@@ -47,6 +47,34 @@ This would output the following toolbar (simplified from full version):
 </div>
 ...
 ```
+
+The default available buttons are:
+* h1
+* h2
+* h3
+* h4
+* h5
+* h6
+* p
+* pre
+* quote
+* bold
+* italics
+* underline
+* ul
+* ol
+* undo
+* redo
+* clear
+* justifyLeft
+* justifyCenter
+* justifyRight
+* html
+* insertImage
+* insertLink
+* unlink
+
+
 The string values put into the ta-toolbar arrays are keys for tools that have been defined as shown in the next section.
 
 ## Creating and Editing Tools
