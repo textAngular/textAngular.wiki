@@ -100,7 +100,7 @@ module.config(function($provide){
 	}]);
 });
 ```
-**Note:** For a full list of commands used in wrapSelection (passes through to execCommand) and their support across browsers refer to [http://quirksmode.org/dom/execCommand.html](http://quirksmode.org/dom/execCommand.html)
+**Note:** For a full list of commands used in wrapSelection (passes through to execCommand) and their support across browsers refer to [http://quirksmode.org/dom/execCommand.html](http://quirksmode.org/dom/execCommand.html) an alternative reference point is [MDN](https://developer.mozilla.org/en-US/docs/Web/API/document.execCommand).
 As follows is an explanation of the individual keys of the tool plugin object:
 (Note that `this` will always refer to the scope of the tool)
 
