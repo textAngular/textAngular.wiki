@@ -8,6 +8,6 @@ This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](h
 * [Displaying HTML](https://github.com/fraywing/textAngular/wiki/Displaying-HTML)
 * [Setting up the Editor](https://github.com/fraywing/textAngular/wiki/Editor-Setup-Options)
 * [Styling the Editor](https://github.com/fraywing/textAngular/wiki/Styling-the-Editor)
-* [Customising the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
+* [Customizing the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
 * [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
 * [Contribution Guidelines](https://github.com/fraywing/textAngular/wiki/Contibution-Guidelines)
