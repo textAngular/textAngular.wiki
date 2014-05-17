@@ -1,4 +1,4 @@
-There are several parts to customising the toolbar;
+There are several parts to customizing the toolbar;
 * changing the classes/styling
 * working with the plugin interface for individual toolbar buttons (referred to as tools from here on)
 * working with multiple toolbars and editors
