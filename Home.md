@@ -10,4 +10,4 @@ This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](h
 * [Styling the Editor](https://github.com/fraywing/textAngular/wiki/Styling-the-Editor)
 * [Customizing the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
 * [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
-* [Contribution Guidelines](https://github.com/fraywing/textAngular/wiki/Contibution-Guidelines)
+* [Contribution Guidelines](https://github.com/fraywing/textAngular/wiki/Contribution-Guidelines)
