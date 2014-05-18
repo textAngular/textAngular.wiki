@@ -1,5 +1,6 @@
-To set global defaults that affect all of your text-angular instances we recommend using an angular decorator.
-See below for an example:
+To set global defaults that affect all of your text-angular instances we recommend using an angular decorator if you are using the minified versions. If you aren't using the minified source files you can edit or replace `textAngular-setup.js` which contains all the settings in a module.
+
+See below for an example of change via decorators:
 
 ```js
 angular.module('textAngularTest', ['textAngular'])
