@@ -4,7 +4,7 @@ See below for an example of change via decorators:
 
 ```js
 angular.module('textAngularTest', ['textAngular'])
-	.config(function($provide){
+	.config(['$provide', function($provide){
 		// this demonstrates how to register a new tool and add it to the default toolbar
 		$provide.decorator('taOptions', ['$delegate', function(taOptions){
 			// $delegate is the taOptions we are decorating
@@ -48,5 +48,5 @@ angular.module('textAngularTest', ['textAngular'])
 			taTools.quote.buttontext = 'quote';
 			return taTools;
 		}]);
-	});
+	}]);
 ```
