@@ -84,7 +84,7 @@ All of the plugin tools are stored on the textAngularManager and should be setup
 First the javascript to create the Tool Plugin:
 
 ```js
-module.config(function($provide){
+module.config(['$provide', function($provide){ 
 	$provide.decorator('taOptions', ['taRegisterTool', '$delegate', function(taRegisterTool, taOptions){
 		// $delegate is the taOptions we are decorating
 		// register the tool with textAngular
@@ -98,7 +98,7 @@ module.config(function($provide){
 		taOptions.toolbar[1].push('colourRed');
 		return taOptions;
 	}]);
-});
+}]);
 ```
 **Note:** For a full list of commands used in wrapSelection (passes through to execCommand) and their support across browsers refer to [http://quirksmode.org/dom/execCommand.html](http://quirksmode.org/dom/execCommand.html) an alternative reference point is [MDN](https://developer.mozilla.org/en-US/docs/Web/API/document.execCommand).
 As follows is an explanation of the individual keys of the tool plugin object:
