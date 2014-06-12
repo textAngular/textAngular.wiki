@@ -39,7 +39,7 @@ Demo is available at: http://www.textangular.com
 ```
 OR (Only in Non IE browsers)
 ```html
-<text-angular ng-model="htmlVariable"></div>
+<text-angular ng-model="htmlVariable"></text-angular>
 ```
 This acts similar to a regular AngularJS / form input if you give it a name attribute, allowing for form submission and AngularJS form validation.
 
