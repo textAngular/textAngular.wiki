@@ -69,10 +69,12 @@ The default available buttons are:
 * justifyLeft
 * justifyCenter
 * justifyRight
+* indent
+* outdent
 * html
 * insertImage
 * insertLink
-* unlink
+* insertVideo
 
 
 The string values put into the ta-toolbar arrays are keys for tools that have been defined as shown in the next section.
