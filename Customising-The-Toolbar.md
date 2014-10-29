@@ -135,7 +135,7 @@ Finally to add this new plugin tool to the example toolbar in **Defining the Too
 In textAngular 1.2.0 we have added the functionality to allow a link an editor to any number of toolbars, also a toolbar can be linked to multiple editors.
 The styling attributes available for the text-angular-toolbar directive are: `ta-toolbar`, `ta-toolbar-class`, `ta-toolbar-group-class`, `ta-toolbar-button-class`, `ta-toolbar-button-active-class`, `ta-focussed-class`. All of these can be set on any individual toolbar or set on the text-angular directive to be placed on the automatically generated toolbar if the `ta-target-toolbars` value isn't set.
 
-**NOTE:** Using `ta-target-toolbars=""` will load up an editor with NO toolbar.
+**NOTE:** Using `ta-target-toolbars="''"` or `ta-toolbar="''"` will load up an editor with NO toolbar, you must input an empty string as leaving it blank is the same as omitting it due to the way angularjs evaluates attributes.
 
 Below are two examples of how to do this:
 
