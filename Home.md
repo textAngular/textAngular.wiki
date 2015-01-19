@@ -11,3 +11,7 @@ This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](h
 * [Customising the Toolbar](https://github.com/fraywing/textAngular/wiki/Customising-The-Toolbar)
 * [Setting Defaults](https://github.com/fraywing/textAngular/wiki/Setting-Defaults)
 * [Contribution Guidelines](https://github.com/fraywing/textAngular/wiki/Contribution-Guidelines)
+
+## API
+
+* [textAngularManager](https://github.com/fraywing/textAngular/wiki/textAngularManager-Module)
