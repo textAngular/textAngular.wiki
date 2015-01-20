@@ -14,4 +14,5 @@ This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](h
 
 ## API
 
+* [Directive Attributes](https://github.com/fraywing/textAngular/wiki/Directives)
 * [textAngularManager](https://github.com/fraywing/textAngular/wiki/textAngularManager-Module)
