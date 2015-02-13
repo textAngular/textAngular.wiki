@@ -15,8 +15,8 @@ This page lists all the attribute options for the directives.
 * **taFocussedClass**: The class to be added to the textAngular element when edited, defaults to value in taOptions.
 * **taTextEditorClass**: The class to be added to the textAngular WYSYWYG element, defaults to value in taOptions.
 * **taHtmlEditorClass**: The class to be added to the textAngular HTML editor element, defaults to value in taOptions.
-* **taTextEditorSetup**: Evaluates to a function on the scope, this function is passed the WYSWYG editor before compilation such that additional directives/attributes can be added.
-* **taHtmlEditorSetup**: Evaluates to a function on the scope, this function is passed the HTML editor before compilation such that additional directives/attributes can be added.
+* **taTextEditorSetup**: Evaluates to a function on the scope, this function is passed the WYSWYG editor element before compilation such that additional directives/attributes can be added.
+* **taHtmlEditorSetup**: Evaluates to a function on the scope, this function is passed the HTML editor element before compilation such that additional directives/attributes can be added.
 * **taFileDrop**: Evaluates to a function on the scope, this function is called whenever a file is dropped onto the editor.
 * **taUnsafeSanitizer**: If this is defined then the sanitiser will be disabled. **IMPORTANT** Only enable this where you trust the users that will be inputting data, this allows ALL tags so is vulnerable to XSS.
 * **tabIndex**: Passes the tabIndex onto the inputs.
