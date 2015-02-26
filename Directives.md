@@ -24,6 +24,7 @@ This page lists all the attribute options for the directives.
 * **taDisabled**: This value is watched on the scope, if it evaluates to true then the editors are all set to read-only mode.
 * **required**: Turns on form validation whereby content is required.
 * **taTargetToolbars**: Evaluates to an array of toolbar names, all of these will be activated when the editor is focussed and will act on the editor.
+* **taPaste**: Passes the pasted HTML through the expression as $html, the result of this expression is what the pasted html becomes. e.g. `ta-paste="modifyHtml($html)"`
 
 The following are available when the default toolbar is used and will be passed onto it;
 
