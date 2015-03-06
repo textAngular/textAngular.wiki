@@ -61,6 +61,7 @@ The default available buttons are:
 * bold
 * italics
 * underline
+* strikeThrough
 * ul
 * ol
 * undo
