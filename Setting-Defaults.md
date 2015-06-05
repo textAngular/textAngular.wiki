@@ -13,7 +13,7 @@ angular.module('textAngularTest', ['textAngular'])
 				['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'pre', 'quote'],
 				['bold', 'italics', 'underline', 'ul', 'ol', 'redo', 'undo', 'clear'],
 				['justifyLeft','justifyCenter','justifyRight'],
-				['html', 'insertImage', 'insertLink', 'unlink']
+				['html', 'insertImage', 'insertLink']
 			];
 			taOptions.classes = {
 				focussed: 'focussed',
@@ -41,7 +41,6 @@ angular.module('textAngularTest', ['textAngular'])
 			taTools.justifyCenter.iconclass = 'icon-align-center';
 			taTools.clear.iconclass = 'icon-ban-circle';
 			taTools.insertLink.iconclass = 'icon-link';
-			taTools.unlink.iconclass = 'icon-link red';
 			taTools.insertImage.iconclass = 'icon-picture';
 			// there is no quote icon in old font-awesome so we change to text as follows
 			delete taTools.quote.iconclass;
