@@ -25,6 +25,8 @@ This page lists all the attribute options for the directives.
 * **required**: Turns on form validation whereby content is required.
 * **taTargetToolbars**: Evaluates to an array of toolbar names, all of these will be activated when the editor is focussed and will act on the editor.
 * **taPaste**: Passes the pasted HTML through the expression as $html, the result of this expression is what the pasted html becomes. e.g. `ta-paste="modifyHtml($html)"`
+* **taResizeForceAspectRatio**: If this is defined then fixed aspect ratios are maintained for all image resizing.
+* **taResizeMaintainAspectRatio**: If this evaluates to true then fixed aspect ratios are maintained during resizing unless the Shift key is pressed.
 
 The following are available when the default toolbar is used and will be passed onto it;
 
