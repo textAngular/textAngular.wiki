@@ -9,10 +9,12 @@ angular.module('textAngularTest', ['textAngular'])
 		$provide.decorator('taOptions', ['$delegate', function(taOptions){
 			// $delegate is the taOptions we are decorating
 			// here we override the default toolbars and classes specified in taOptions.
+			forceTextAngularSanitize: true, // set false to allow the textAngular-sanitize provider to be replaced
+			keyMappings : [], 	// allow customizable keyMappings for specialized key boards or languages
 			taOptions.toolbar = [
 				['h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'pre', 'quote'],
 				['bold', 'italics', 'underline', 'ul', 'ol', 'redo', 'undo', 'clear'],
-				['justifyLeft','justifyCenter','justifyRight'],
+				['justifyLeft','justifyCenter','justifyRight', 'justifyFull'],
 				['html', 'insertImage', 'insertLink']
 			];
 			taOptions.classes = {
@@ -48,4 +50,79 @@ angular.module('textAngularTest', ['textAngular'])
 			return taTools;
 		}]);
 	}]);
+```
+
+## Some Details
+
+### forceTextAngularSanitize
+Set false to allow the textAngular-sanitize provider to be replaced with angular-sanitize or a custom provider.  If true and textAngular-sanitize is not detected, throw an error.
+
+###	keyMappings
+Allow customizable keyMappings for specialized key boards or languages: keyMappings provides key mappings that are attached to a given commandKeyCode.  To modify a specific keyboard binding, provide a function which returns true for the event you wish to map to.
+To disable a specific keyboard binding, provide a function which returns false.
+Note: 'RedoKey' and 'UndoKey' are internally bound to the redo and undo functionality.
+
+At present, the following commandKeyCodes are in use:
+98, 'TabKey', 'ShiftTabKey', 105, 117, 'UndoKey', 'RedoKey'
+
+To map to an new commandKeyCode, add a new key mapping to the keyMappings. For example to map ctrl+9 to the commandKeyCode: 'CustomKey':
+```js
+{
+	commandKeyCode: 'CustomKey', 
+	testForKey: function (event) {
+		if (event.keyCode=57 && event.ctrlKey && !event.shiftKey && !event.altKey) return true;
+	} 
+}
+```
+
+Then where taRegisterTool(...) is called, add a commandKeyCode: 'CustomKey' and your tool will be bound to ctrl+9.
+
+Hence to modify one of the existing bound keys, add a modified version of one of the:
+```js
+// 'bold' tool - 'Ctrl + b Key'
+{	commandKeyCode: 98, 
+	if (event.keyCode=98 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
+
+},
+// 'indent' tool - 'Tab Key'
+{	commandKeyCode: 9, 
+	if (event.keyCode=9 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
+
+},
+// 'outdent' tool - 'Shift + Tab Key'
+{	commandKeyCode: 9, 
+	if (event.keyCode=9 && !event.ctrlKey && !event.metaKey && event.shiftKey && !event.altKey) return true;
+
+},
+// 'italics' tool - 'Ctrl + i Key'
+{	commandKeyCode: 105, 
+	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+
+},
+// 'underline' tool - 'Ctrl + u Key'
+{	commandKeyCode: 117, 
+	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+
+},
+// UNDO - 'Ctrl + z Key'
+{	commandKeyCode: 'UndoKey, 
+	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+
+},
+// REDO - 'Ctrl + y Key'
+{	commandKeyCode: 'RedoKey', 
+	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+
+},
+```
+
+
+To completely disable one of the already bound commandKeyCodes such as 'RedoKey' or 'UndoKey' add:
+```js
+{	commandKeyCode: 'RedoKey', 
+	testForKey: function (event) { return false; } 
+},
+{	commandKeyCode: 'UndoKey', 
+	testForKey: function (event) { return false; } 
+},
 ```

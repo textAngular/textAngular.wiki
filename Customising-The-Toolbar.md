@@ -70,6 +70,7 @@ The default available buttons are:
 * justifyLeft
 * justifyCenter
 * justifyRight
+* justifyFull
 * indent
 * outdent
 * html

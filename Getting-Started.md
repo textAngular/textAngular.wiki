@@ -1,22 +1,22 @@
-textAngular v1.2
+textAngular v1.4
 ===========
 
 Demo is available at: http://www.textangular.com
 
 ## Requirements
 
-1. `AngularJS` ≥ `1.2.x` ;
-2. `textAngular-Sanitize` This is a fork of Angular Sanitize v1.2.x. The standard Angular Sanitize strips out some attributes that it shouldn't in the case of textAngular.
+1. `AngularJS` ≥ `1.3.x` ;
+2. `textAngular-Sanitize` This is a fork of Angular Sanitize v1.2.x. The standard Angular Sanitize strips out some attributes that it shouldn't in the case of textAngular.  Note: With release ≥ 1.4.3, taOptions.forceTextAngularSanitize defaults to true, which enforces this requirement.  Setting this to false allows textAngular-Sanitize to be replaced with a more specialized sanitize provider. 
 
 ### Optional requirements
 
 1. [Bootstrap 3.x](http://getbootstrap.com/) for the default styles
 2. [Font-Awesome 4.x](http://fortawesome.github.io/Font-Awesome/) for the default icons on the toolbar
-3. [Rangy 1.x](https://code.google.com/p/rangy/) for better activeState detection and more dynamic plugins, also the selectionsaverestore module.
+3. [Rangy 1.3.x](https://code.google.com/p/rangy/) for better activeState detection and more dynamic plugins, also the selectionsaverestore module.
 
 ### Usage
 
-1. Get textAngular via `bower install textAngular`, using the cdn at http://cdnjs.cloudflare.com/ajax/libs/textAngular/1.2.1/textAngular.min.js or from the github page https://github.com/fraywing/textAngular/releases/latest
+1. Get textAngular via `bower install textAngular`, using the cdn at https://cdnjs.cloudflare.com/ajax/libs/textAngular/1.4.2/dist/textAngular.min.js or from the github page https://github.com/fraywing/textAngular/releases/latest
 2. Include textAngular-sanitize.js or angular-sanitize.min.js in your project using script tags
 3. Include textAngular.js and textAngular-setup.js or textAngular.min.js in your project using script tags
 4. Include the following in your CSS as a starting point, this helps with displaying the editor in a sensible fashion:  
