@@ -105,7 +105,7 @@ Hence to modify one of the existing bound keys, add a modified version of one of
 
 },
 // UNDO - 'Ctrl + z Key'
-{	commandKeyCode: 'UndoKey, 
+{	commandKeyCode: 'UndoKey', 
 	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
