@@ -2,7 +2,7 @@ Welcome to the textAngular wiki!
 
 This is the homepage for the new docs (1.2.0 and newer). For the old 1.1.x docs, go [here](https://github.com/fraywing/textAngular/wiki/textAngular-Docs-v1.1.x).
 
-## Pages:
+## Guides
 
 * [Getting Started](https://github.com/fraywing/textAngular/wiki/Getting-Started)
 * [Displaying HTML](https://github.com/fraywing/textAngular/wiki/Displaying-HTML)
