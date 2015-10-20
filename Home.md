@@ -1,6 +1,6 @@
 Welcome to the textAngular wiki!
 
-This is the home page for the new 1.2.x Docs, for the old 1.1.x docs go [Here](https://github.com/fraywing/textAngular/wiki/textAngular-Docs-v1.1.x)
+This is the homepage for the new docs (1.2.0 and newer). For the old 1.1.x docs, go [here](https://github.com/fraywing/textAngular/wiki/textAngular-Docs-v1.1.x).
 
 ## Pages:
 
