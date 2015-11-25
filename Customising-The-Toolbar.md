@@ -77,6 +77,8 @@ The default available buttons are:
 * insertImage
 * insertLink
 * insertVideo
+* wordcount
+* charcount
 
 
 The string values put into the ta-toolbar arrays are keys for tools that have been defined as shown in the next section.
