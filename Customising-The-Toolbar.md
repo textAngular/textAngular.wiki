@@ -8,7 +8,7 @@ There are several parts to customising the toolbar;
 The toolbar is an implementation of Bootstraps [Button Toolbar](http://getbootstrap.com/components/#btn-groups-single). There are 4 HTML attributes you can set on the text-angular tag to change the defaults, here is shown what the defaults are:
 
 ```html
-<div text-angular ng-model="htmlVariable" ta-toolbar-class="btn-toolbar" ta-toolbar-group-class="btn-group" ta-toolbar-button-class="btn btn-default" ta-toolbar-button-active-class="active"></div>
+<div text-angular ng-model="htmlVariable" ta-toolbar-class="btn-toolbar" ta-toolbar-group-class="btn-group" ta-toolbar-button-class="btn btn-default" ta-toolbar-active-button-class="active"></div>
 ```
 
 Converts to:
