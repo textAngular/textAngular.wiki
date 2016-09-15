@@ -101,7 +101,7 @@ Hence to modify one of the existing bound keys, add a modified version of one of
 },
 // 'underline' tool - 'Ctrl + u Key'
 {	commandKeyCode: 117, 
-	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode=85 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
 // UNDO - 'Ctrl + z Key'
