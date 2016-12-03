@@ -28,6 +28,9 @@ This page lists all the attribute options for the directives.
 * **taResizeForceAspectRatio**: If this is defined then fixed aspect ratios are maintained for all image resizing.
 * **taResizeMaintainAspectRatio**: If this evaluates to true then fixed aspect ratios are maintained during resizing unless the Shift key is pressed.
 * **taMaxText**: Validates whether the content length is not more than the specified value.
+* **taKeepStyles**: Normally when html is pasted into the editor, taFixChrome removes the following styles:  font-family: inherit; line-height: <number> color: inherit; color: rgb( <rgb-component>#{3} ); background-color: rgb( <rgb-component>#{3} );
+But when taKeepStyles == "true", these are kept.
+ 
 
 The following are available when the default toolbar is used and will be passed onto it;
 
