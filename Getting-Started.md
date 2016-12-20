@@ -28,7 +28,7 @@ Demo is available at: http://www.textangular.com
         overflow: auto;
         font-family: inherit;
         font-size: 100%;
-        margin:20px 0;
+        margin: 20px 0;
     }
     ```
 
