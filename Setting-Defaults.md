@@ -70,7 +70,7 @@ To map to an new commandKeyCode, add a new key mapping to the keyMappings. For e
 {
 	commandKeyCode: 'CustomKey', 
 	testForKey: function (event) {
-		if (event.keyCode=57 && event.ctrlKey && !event.shiftKey && !event.altKey) return true;
+		if (event.keyCode == 57 && event.ctrlKey && !event.shiftKey && !event.altKey) return true;
 	} 
 }
 ```
@@ -81,37 +81,37 @@ Hence to modify one of the existing bound keys, add a modified version of one of
 ```js
 // 'bold' tool - 'Ctrl + b Key'
 {	commandKeyCode: 98, 
-	if (event.keyCode=98 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 98 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
 
 },
 // 'indent' tool - 'Tab Key'
 {	commandKeyCode: 9, 
-	if (event.keyCode=9 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 9 && !event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) return true;
 
 },
 // 'outdent' tool - 'Shift + Tab Key'
 {	commandKeyCode: 9, 
-	if (event.keyCode=9 && !event.ctrlKey && !event.metaKey && event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 9 && !event.ctrlKey && !event.metaKey && event.shiftKey && !event.altKey) return true;
 
 },
 // 'italics' tool - 'Ctrl + i Key'
 {	commandKeyCode: 105, 
-	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
 // 'underline' tool - 'Ctrl + u Key'
 {	commandKeyCode: 117, 
-	if (event.keyCode=85 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 85 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
 // UNDO - 'Ctrl + z Key'
 {	commandKeyCode: 'UndoKey', 
-	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
 // REDO - 'Ctrl + y Key'
 {	commandKeyCode: 'RedoKey', 
-	if (event.keyCode=98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
+	if (event.keyCode == 98 && (event.ctrlKey || event.metaKey) && !event.shiftKey && !event.altKey) return true;
 
 },
 ```
