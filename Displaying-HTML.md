@@ -5,4 +5,4 @@ An example of this is our youtube plugin. When you insert a video using the butt
 ```html
 <div ta-bind ng-model="htmlcontent"></div>
 ```
-To explain this, `ta-bind`; this invokes the ta-bind directive. `ng-model="htmlcontent"` this tells the ta-bind directive that the HTML code to display is contained in the `$scope.htmlcontent` variable.
+To explain this, `ta-bind`; this invokes the ta-bind directive. `ng-model="htmlcontent"` this tells the ta-bind directive that the HTML code to display is contained in the `$scope.htmlcontent` variable..
